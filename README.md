@@ -27,4 +27,3 @@ This is the final stage of the nand2tetris compilation pipeline:
 Jack source → [JackCompiler] → VM code → [VMtranslator] → Assembly → [HackAssembler] → Binary
 ```
 
-Part of the [nand2tetris](https://www.nand2tetris.org/) course (Project 06).
